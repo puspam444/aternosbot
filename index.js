@@ -7,8 +7,8 @@ app.listen(3000, () => console.log('Web server running'));
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: DRAVENIXSMP.aternos.me
-    port: 37268
+    host: DRAVENIXSMP.aternos.me, 
+    port: 37268,
     username: 'AFK_Bot_247',
     version: '1.21.11'
   });
