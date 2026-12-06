@@ -1,4 +1,4 @@
-const mineflayer = require('mineflayer');
+iconst mineflayer = require('mineflayer');
 const express = require('express');
 const app = express();
 
