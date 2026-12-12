@@ -7,7 +7,7 @@ app.listen(3000, () => console.log('Web server running'));
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'playlapatasmpfun.aternos.me', 
+    host: 'playlapatasmpfun.aternos.mue', 
     port: 58799,
     username: 'AFK_Bot_247',
     version: '1.21.11'
